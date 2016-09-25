@@ -1,14 +1,14 @@
-The "vobject" data format is used by the vCard and iCalendar file formats. It does not have a specification (or a name) in and of itself, but is defined in both the iCalendar and vCard specifications as if it were unique to those data formats. The name "vobject" comes from the fact that components within the data format typically begin with the letter "V".
+The "vobject" data format is used by vCard and iCalendar files. It does not have a specification in and of itself, but is defined by both the iCalendar and vCard specifications as if it were unique to those specifications. The name "vobject" comes from a naming convention where certain objects within the data format are always given names that start with the letter "V".
 
 The vobject data model consists of **components** and **properties**.
 
-A **component** consists of a collection of properties and components (components can be nested within other components).  Lines that start with "BEGIN:" mark the beginning of a component, and lines that start with "END:" mark the end of a component.
+A **component** consists of a collection of properties and nested components.  Lines that start with "BEGIN:" mark the beginning of a component, and lines that start with "END:" mark the end of a component.
 
 A **property** consists of a name, an optional group name (a way of saying that certain properties belong together), a list of parameters (key/value attributes), and a value.
 
 Each line of text within a component is a property. The property's name is located at the beginning of the line. If the property belongs to a group, then the line begins with the group name, followed by a dot, followed by the property name. The property's parameters are located in between the property name and the first colon character. The property's value is located after the first colon character.
 
-Properties with large values are typically **folded**, meaning their values are split across multiple lines.  Folded lines are identified by the fact that they begin with a whitespace character (a space or a tab).  The vCard and iCalendar specifications recommend that lines be folded once they get to be 75 characters long, but line folding is not required.
+Properties with large values are typically **folded**, meaning their values are split across multiple lines.  Folded lines are identified by the fact that they begin with a whitespace character (a space or a tab).  The vCard and iCalendar specifications recommend that lines longer than 75 characters should be folded, but line folding is not required.
 
 There are two different versions of the vobject data format. This library refers to them as **syntax styles**.  They are similar to each other, but not identical. See [[Syntax style differences]] for more information.
 
