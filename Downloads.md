@@ -1,0 +1,24 @@
+| Version | Release Date | Downloads |
+| ------- | ------------ | --------- |
+| *1.0.0* | _2016-08-30_ | [JAR][1.0.0-jar] &bull; [Source][1.0.0-src] &bull; Javadocs ([JAR][1.0.0-javadocs-jar] \| [HTML][1.0.0-javadocs]) |
+
+**Maven**
+
+```xml
+<dependency>
+   <groupId>com.github.mangstadt</groupId>
+   <artifactId>vinnie</artifactId>
+   <version>VERSION</version>
+</dependency>
+```
+
+**Gradle**
+
+```
+compile 'com.github.mangstadt:vinnie:VERSION'
+```
+
+[1.0.0-jar]: http://search.maven.org/remotecontent?filepath=com/github/mangstadt/vinnie/1.0.0/vinnie-1.0.0.jar
+[1.0.0-src]: http://search.maven.org/remotecontent?filepath=com/github/mangstadt/vinnie/1.0.0/vinnie-1.0.0-sources.jar)
+[1.0.0-javadocs-jar]: http://search.maven.org/remotecontent?filepath=com/github/mangstadt/vinnie/1.0.0/vinnie-1.0.0-javadoc.jar
+[1.0.0-javadocs]: http://mangstadt.github.io/vinnie/javadocs/1.0.0/index.html
