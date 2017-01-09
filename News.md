@@ -1,3 +1,7 @@
+#January 8, 2017#
+
+Version 2.0.0 released.
+
 #October 8, 2016#
 
 Version 1.0.1 released.

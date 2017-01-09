@@ -1,3 +1,8 @@
+# 2.0.0
+_January 8, 2017_
+
+* Added ability to disable comma escaping in semi-structured values. Commas should not be escaped in old-style syntax, since it does not recognize multi-valued components the way new-style syntax does (see [this ticket](https://github.com/mangstadt/ez-vcard/issues/67)).
+
 # 1.0.1
 _October 8, 2016_
 
