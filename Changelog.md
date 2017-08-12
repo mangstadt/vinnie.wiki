@@ -1,3 +1,8 @@
+# 2.0.1
+_August 12, 2017_
+
+* Folded property values encoded in quoted-printable are no longer indented (see [Issue 1](https://github.com/mangstadt/vinnie/issues/1)).
+
 # 2.0.0
 _January 8, 2017_
 
