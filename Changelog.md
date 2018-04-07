@@ -1,3 +1,8 @@
+# 2.0.2
+_April 7, 2018_
+
+* Added OSGi support (see [Issue 2](https://github.com/mangstadt/vinnie/issues/2)).
+
 # 2.0.1
 _August 12, 2017_
 
