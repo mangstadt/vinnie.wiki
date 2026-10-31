@@ -1,3 +1,12 @@
+# 3.0.0-SNAPSHOT
+_not released yet_
+
+ * Component names and parameter names are now represented as `LaciToken` instances instead of strings. This fixes a [locale-related, character casing edge case](https://github.com/mangstadt/vinnie/pull/5). `LaciToken` enforces locale-safe upper/lower case conversions and case-insensitive string matching.
+ * `VObjectWriter.getFoldedLineWriter()` method has been removed. To customize line folding settings, user now must create their own `FoldedLineWriter` instance and pass that into the `VObjectWriter`. To disable line folding completely, use the `VObjectWriter.withoutLineFolding()` static constructor.
+ * Trailing escaped semicolons are no longer trimmed when "trim trailing semicolons" is enabled.
+ * Fixed some edge case bugs related to line folding.
+ * Fixed empty lines at the beginning of a stream not being skipped.
+
 # 2.0.2
 _April 7, 2018_
 
