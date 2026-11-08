@@ -1,5 +1,5 @@
 # 3.0.0-SNAPSHOT
-_not released yet_
+_November 8, 2026_
 
  * Min Java version increased from 1.6 to 1.8.
  * Component names and parameter names are now represented as `LaciToken` instances instead of strings. This fixes a [locale-related, character casing edge case](https://github.com/mangstadt/vinnie/pull/5). `LaciToken` enforces locale-safe upper/lower case conversions and case-insensitive string matching.
