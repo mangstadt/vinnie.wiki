@@ -1,4 +1,4 @@
-# 3.0.0-SNAPSHOT
+# 3.0.0
 _November 8, 2026_
 
  * Min Java version increased from 1.6 to 1.8.
