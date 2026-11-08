@@ -4,6 +4,7 @@ _November 8, 2026_
  * Min Java version increased from 1.6 to 1.8.
  * Component names and parameter names are now represented as `LaciToken` instances instead of strings. This fixes a [locale-related, character casing edge case](https://github.com/mangstadt/vinnie/pull/5). `LaciToken` enforces locale-safe upper/lower case conversions and case-insensitive string matching.
  * `VObjectWriter.getFoldedLineWriter()` method has been removed. To customize line folding settings, user now must create their own `FoldedLineWriter` instance and pass that into the `VObjectWriter`. To disable line folding completely, use the `VObjectWriter.withoutLineFolding()` static constructor.
+ * Renamed `SyntaxStyle` enums. `OLD` is now `LEGACY`, and `NEW` is now `MODERN`.
  * Trailing escaped semicolons are no longer trimmed when writing structured and semi-structured values with "include trailing semicolons" turned off.
  * Fixed some edge case bugs related to line folding.
  * Fixed empty lines at the beginning of a stream not being skipped.
